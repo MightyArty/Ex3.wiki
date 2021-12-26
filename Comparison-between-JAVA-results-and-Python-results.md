@@ -3,20 +3,20 @@
 ***
 **Shortest Path between 0 --> 2**
 
-![ShortPath](https://github.com/MightyArty/Ex3/blob/main/Screen%20Shot%202021-12-26%20at%2014.07.16.png?raw=true)
+![Shortest Path](https://i.ibb.co/XYd3wgS/Screen-Shot-2021-12-26-at-19-10-51.png)
 
 **Center**
 
-![Center](https://github.com/MightyArty/Ex3/blob/main/Screen%20Shot%202021-12-26%20at%2014.12.10.png?raw=true)
+![Center](https://i.ibb.co/1XfbdNb/Screen-Shot-2021-12-26-at-19-11-08.png)
 
 **TSP**
 
-![TSP](https://github.com/MightyArty/Ex3/blob/main/Screen%20Shot%202021-12-26%20at%2014.25.29.png?raw=true)
+![TSP](https://i.ibb.co/6v6s14p/Screen-Shot-2021-12-26-at-19-11-18.png)
 
 **Load from JSON**
 
-![load](https://github.com/MightyArty/Ex3/blob/main/Screen%20Shot%202021-12-26%20at%2014.41.11.png?raw=true)
+![load](https://i.ibb.co/YdL1j2z/Screen-Shot-2021-12-26-at-19-11-27.png)
 
 **Save to JSON**
 
-![save](https://github.com/MightyArty/Ex3/blob/main/Screen%20Shot%202021-12-26%20at%2014.45.42.png?raw=true)
+![save](https://i.ibb.co/VCbdHWc/Screen-Shot-2021-12-26-at-19-11-37.png)
