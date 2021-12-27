@@ -25,6 +25,3 @@ On each graph we can :
 * State diagrams are directed multigraphs that represent finite state machines.
 * Commutative diagrams are digraphs used in category theory, where the vertices represent (mathematical) objects and the arrows represent morphisms, with the property that all directed paths with the same start and endpoints lead to the same result by composition.
 
-***
-### **Comparison between JAVA results and Python results**
-
